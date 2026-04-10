@@ -10,6 +10,11 @@
     scroll-behavior: smooth;
   }
 
+  /* Compensar el navbar fijo en los anchors */
+  [id] {
+    scroll-margin-top: 80px;
+  }
+
   body {
     @apply bg-cream-50 text-warm-500 font-sans antialiased;
     font-feature-settings: "kern" 1, "liga" 1;

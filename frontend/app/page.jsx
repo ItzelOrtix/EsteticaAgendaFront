@@ -1,16 +1,17 @@
 'use client';
 
+import Navbar from '../components/Navbar';
 
 const BUSINESS_NAME = process.env.NEXT_PUBLIC_BUSINESS_NAME || 'Studio Élégance';
-const PHONE = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '';
+const PHONE = process.env.NEXT_PUBLIC_BUSINESS_PHONE || '529514119974';
 
 const SERVICES = [
-  { icon: '💅', name: 'Manicura & Pedicura', desc: 'Semipermanente, gel, acrílico y cuidado completo de manos y pies.' },
+  { icon: '🌸', name: 'Manicura & Pedicura', desc: 'Semipermanente, gel, acrílico y cuidado completo de manos y pies.' },
   { icon: '🌸', name: 'Tratamientos Faciales', desc: 'Limpieza profunda, hidratación y rituales de luminosidad.' },
-  { icon: '💄', name: 'Maquillaje Profesional', desc: 'Para eventos, sesiones fotográficas o tu día especial.' },
-  { icon: '✂️', name: 'Cuidado del Cabello', desc: 'Corte, color, mechas, keratina y tratamientos capilares.' },
-  { icon: '✨', name: 'Cejas & Pestañas', desc: 'Diseño de cejas, laminado, extensiones y lifting de pestañas.' },
-  { icon: '💆', name: 'Masajes & Spa', desc: 'Rituales de relajación para reconectar con tu bienestar.' },
+  { icon: '🌸', name: 'Maquillaje Profesional', desc: 'Para eventos, sesiones fotográficas o tu día especial.' },
+  { icon: '🌸', name: 'Cuidado del Cabello', desc: 'Corte, color, mechas, keratina y tratamientos capilares.' },
+  { icon: '🌸', name: 'Cejas & Pestañas', desc: 'Diseño de cejas, laminado, extensiones y lifting de pestañas.' },
+  { icon: '🌸', name: 'Masajes & Spa', desc: 'Rituales de relajación para reconectar con tu bienestar.' },
 ];
 
 const STEPS = [
@@ -27,10 +28,13 @@ export default function HomePage() {
   return (
     <div className="min-h-screen font-sans">
 
+      <Navbar />
+
       {/* ══════════════════════════════════════════
           HERO
       ══════════════════════════════════════════ */}
       <section
+        id="inicio"
         className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6 bg-luxury-hero"
       >
         {/* Patrón de fondo sutil */}
@@ -217,6 +221,7 @@ export default function HomePage() {
           CÓMO FUNCIONA
       ══════════════════════════════════════════ */}
       <section
+        id="proceso"
         className="py-28 px-6 relative overflow-hidden"
         style={{ background: 'linear-gradient(180deg, #fdf5f7 0%, #fdfaf5 100%)' }}
       >
