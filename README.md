@@ -1,5 +1,7 @@
 # Agenda para estéticas: frontend
 
+![Studio Élégance, landing de la agenda](https://raw.githubusercontent.com/ItzelOrtix/Portfolio/main/Estetica.png)
+
 Interfaz web del sistema de citas para estéticas y salones de belleza. Incluye el panel del salón, con la agenda en tiempo real, y la página donde cada clienta agenda su cita.
 
 Backend y API: [EsteticaAgendaBack](https://github.com/ItzelOrtix/EsteticaAgendaBack)
