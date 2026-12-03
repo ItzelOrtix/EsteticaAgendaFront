@@ -33,3 +33,7 @@ npm run dev
 ## Autora
 
 Itzel Ortiz ([@ItzelOrtix](https://github.com/ItzelOrtix)) · [LinkedIn](https://www.linkedin.com/in/itzel-ortiz-dev)
+
+## Derechos de autor
+
+© 2026 Itzel Ortiz. Todos los derechos reservados. El código está publicado para que puedas revisarlo como parte de mi portafolio. No está permitido copiarlo, redistribuirlo ni usarlo, total o parcialmente, sin mi autorización por escrito.
